@@ -1,0 +1,9 @@
+[package]
+name = "orders-infrastructure"
+edition.workspace = true
+version.workspace = true
+publish = false
+
+[dependencies]
+orders-application.workspace = true
+orders-domain.workspace = true

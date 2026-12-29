@@ -1,0 +1,9 @@
+[package]
+name = "orders-application"
+edition.workspace = true
+version.workspace = true
+publish = false
+
+[dependencies]
+orders-domain.workspace = true
+shared.workspace = true

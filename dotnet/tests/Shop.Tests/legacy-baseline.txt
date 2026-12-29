@@ -1,0 +1,3 @@
+# Known legacy violations. This list only shrinks: never add a line.
+Shop.Features.Billing.Application.ApplyLateFee
+Shop.Features.Billing.Application.IssueInvoice

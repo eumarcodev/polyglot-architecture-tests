@@ -1,0 +1,10 @@
+[package]
+name = "billing-application"
+edition.workspace = true
+version.workspace = true
+publish = false
+
+[dependencies]
+billing-domain.workspace = true
+shared.workspace = true
+orders-domain.workspace = true

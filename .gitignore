@@ -1,0 +1,9 @@
+bin/
+obj/
+target/
+build/
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.import_linter_cache/

@@ -1,0 +1,14 @@
+[package]
+name = "architecture-tests"
+edition.workspace = true
+version.workspace = true
+publish = false
+
+[dev-dependencies]
+billing-application.workspace = true
+billing-infrastructure.workspace = true
+cargo_metadata.workspace = true
+orders-application.workspace = true
+orders-domain.workspace = true
+orders-infrastructure.workspace = true
+orders-legacy-adapter.workspace = true

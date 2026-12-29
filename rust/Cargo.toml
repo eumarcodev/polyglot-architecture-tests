@@ -1,0 +1,19 @@
+[workspace]
+resolver = "3"
+members = ["features/*/*", "shared", "legacy", "architecture-tests"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+billing-application = { path = "features/billing/application" }
+billing-domain = { path = "features/billing/domain" }
+billing-infrastructure = { path = "features/billing/infrastructure" }
+legacy = { path = "legacy" }
+orders-application = { path = "features/orders/application" }
+orders-domain = { path = "features/orders/domain" }
+orders-infrastructure = { path = "features/orders/infrastructure" }
+orders-legacy-adapter = { path = "features/orders/legacy-adapter" }
+shared = { path = "shared" }
+cargo_metadata = "0.23.1"

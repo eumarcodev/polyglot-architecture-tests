@@ -1,0 +1,9 @@
+[package]
+name = "orders-legacy-adapter"
+edition.workspace = true
+version.workspace = true
+publish = false
+
+[dependencies]
+orders-application.workspace = true
+legacy.workspace = true

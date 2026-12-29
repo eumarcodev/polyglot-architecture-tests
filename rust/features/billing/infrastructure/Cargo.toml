@@ -1,0 +1,9 @@
+[package]
+name = "billing-infrastructure"
+edition.workspace = true
+version.workspace = true
+publish = false
+
+[dependencies]
+billing-application.workspace = true
+billing-domain.workspace = true
